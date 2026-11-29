@@ -1,0 +1,2 @@
+# python-mini-project
+MY FIRST MINI PROJECT USING PYTHON
